@@ -66,6 +66,10 @@ The server provides the following tools for querying the API:
 - `get_type_hierarchy`: Show inheritance relationships
 - `find_usages`: Find where a type/function is used
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yworks-mcp-typescribe).
+
 ## Getting Started
 
 ### Prerequisites
